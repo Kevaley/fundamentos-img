@@ -27,4 +27,9 @@ En cada link podrán encontrar un google colab correspondiente a la materia vist
 
 - Semana 14: Bordes y Hough - [[Link]](https://colab.research.google.com/drive/1VuCTNwbU80UR1XMiNMc8YQvlueoeIhLY?usp=sharing)
 
+- Semana 15: Segmentación - [[Link]]
+- (https://colab.research.google.com/drive/1OsQMyAzAhX2HxW6Dxe_FnweF7zkSnElt)
+
+- Semana 16: Métricas - [[Link]](https://colab.research.google.com/drive/1e-21jG8aHGyj1I6NcMn5ZGZCwuVphybf)
+
 
